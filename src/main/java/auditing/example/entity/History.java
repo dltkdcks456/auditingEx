@@ -26,6 +26,11 @@ public class History {
 
     protected History() {}
 
+    public History(String message, String createdBy) {
+        this.message = message;
+        this.createdBy = createdBy;
+    }
+
     public History(String message) {
         this.message = message;
     }
